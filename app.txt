@@ -1,1 +1,2 @@
 "BIENVENIDO AL SISTEMA EDUCA" 
+Funcionalidad de Registro de usuarios lista
